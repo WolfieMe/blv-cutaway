@@ -3509,6 +3509,18 @@
 		)
 		(uuid "a4c3723a-c2b1-4301-be6d-8175ae8a8ab5")
 	)
+	(text "Make sure resistors are close to the RP2350A\nGet characteristic line impedance to 90 ohms"
+		(exclude_from_sim no)
+		(at 240.284 109.474 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left top)
+		)
+		(uuid "bb456f64-43c1-4fa2-8059-2f930fafe781")
+	)
 	(text "C4 must\nbe close\nto input"
 		(exclude_from_sim no)
 		(at 121.92 122.428 0)
@@ -3788,6 +3800,10 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fa0363df-3ecc-45ad-bca7-51bc4b42349f")
+	)
+	(no_connect
+		(at 22.86 104.14)
+		(uuid "dc3fad14-fed2-4864-b133-74f06734758f")
 	)
 	(wire
 		(pts
@@ -4161,7 +4177,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 120.65) (xy 247.65 120.65)
+			(xy 242.57 120.65) (xy 256.54 120.65)
 		)
 		(stroke
 			(width 0)
@@ -4211,6 +4227,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 130.81) (xy 246.38 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47dbf1dc-c9f9-4073-9057-ec9dd38a94aa")
+	)
+	(wire
+		(pts
 			(xy 217.17 101.6) (xy 217.17 110.49)
 		)
 		(stroke
@@ -4251,7 +4277,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 120.65) (xy 255.27 120.65)
+			(xy 266.7 120.65) (xy 264.16 120.65)
 		)
 		(stroke
 			(width 0)
@@ -4481,7 +4507,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 118.11) (xy 255.27 118.11)
+			(xy 266.7 118.11) (xy 264.16 118.11)
 		)
 		(stroke
 			(width 0)
@@ -4601,7 +4627,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 128.27) (xy 250.19 128.27)
+			(xy 242.57 128.27) (xy 246.38 128.27)
 		)
 		(stroke
 			(width 0)
@@ -4721,7 +4747,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 118.11) (xy 247.65 118.11)
+			(xy 242.57 118.11) (xy 256.54 118.11)
 		)
 		(stroke
 			(width 0)
@@ -5399,16 +5425,6 @@
 		)
 		(uuid "268ff15c-2ce1-400d-be66-9feba2b76216")
 	)
-	(label "GPIO0"
-		(at 22.86 104.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "470b2861-f15e-44af-9a24-db12ff16e751")
-	)
 	(label "QSPI_SD3"
 		(at 167.64 151.13 0)
 		(effects
@@ -5439,16 +5455,6 @@
 		)
 		(uuid "59650e26-25a3-4229-aff2-79427ca4dd91")
 	)
-	(label "GPIO0"
-		(at 250.19 128.27 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "675bd59b-dd03-4019-8a00-1dadcedcc907")
-	)
 	(label "VREG_AVDD"
 		(at 163.83 107.95 0)
 		(effects
@@ -5468,6 +5474,28 @@
 			(justify left bottom)
 		)
 		(uuid "73642b12-38b8-471b-9f3c-9481da4f2ddf")
+	)
+	(label "MCU_USB_D-"
+		(at 256.54 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify right bottom)
+		)
+		(uuid "7d765c5e-07a3-4fad-93ab-fc83eaf272cd")
+	)
+	(label "MCU_USB_D+"
+		(at 256.54 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify right bottom)
+		)
+		(uuid "847f020a-d8b2-49e1-bad4-c75a16ea9805")
 	)
 	(label "QSPI_SD2"
 		(at 49.53 119.38 0)
@@ -5621,7 +5649,7 @@
 	)
 	(global_label "USB_D-"
 		(shape input)
-		(at 257.81 120.65 0)
+		(at 266.7 120.65 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5631,7 +5659,7 @@
 		)
 		(uuid "02313bb4-faf4-40d2-856a-650c1a72b694")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 268.4152 120.65 0)
+			(at 277.3052 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5645,7 +5673,7 @@
 	)
 	(global_label "USB_D+"
 		(shape input)
-		(at 257.81 118.11 0)
+		(at 266.7 118.11 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5655,7 +5683,7 @@
 		)
 		(uuid "4698a3ce-5a93-4b35-8289-67071f47669b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 268.4152 118.11 0)
+			(at 277.3052 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5666,6 +5694,28 @@
 				(justify left)
 			)
 		)
+	)
+	(hierarchical_label "I2C0_SCL"
+		(shape bidirectional)
+		(at 246.38 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0bed0ea0-5e88-4095-bf37-b6b8e6904868")
+	)
+	(hierarchical_label "I2C0_SDA"
+		(shape bidirectional)
+		(at 246.38 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a25a89cb-9899-409e-86b4-5b581c736a63")
 	)
 	(symbol
 		(lib_id "power:+3V3")
@@ -6718,7 +6768,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 251.46 120.65 90)
+		(at 260.35 120.65 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6728,7 +6778,7 @@
 		(dnp no)
 		(uuid "3e2fb668-7118-4135-b0bf-3f08bc587c64")
 		(property "Reference" "R9"
-			(at 251.46 122.936 90)
+			(at 260.35 122.936 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6738,7 +6788,7 @@
 			)
 		)
 		(property "Value" "27"
-			(at 251.46 120.65 90)
+			(at 260.35 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6748,7 +6798,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 251.46 122.428 90)
+			(at 260.35 122.428 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6759,7 +6809,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 251.46 120.65 0)
+			(at 260.35 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6770,7 +6820,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 251.46 120.65 0)
+			(at 260.35 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9142,7 +9192,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 251.46 118.11 90)
+		(at 260.35 118.11 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9152,7 +9202,7 @@
 		(dnp no)
 		(uuid "de120cb3-9f07-4898-9cf7-1df169c227b6")
 		(property "Reference" "R8"
-			(at 251.46 116.078 90)
+			(at 260.35 116.078 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9162,7 +9212,7 @@
 			)
 		)
 		(property "Value" "27"
-			(at 251.46 118.11 90)
+			(at 260.35 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9172,7 +9222,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 251.46 119.888 90)
+			(at 260.35 119.888 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9183,7 +9233,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 251.46 118.11 0)
+			(at 260.35 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9194,7 +9244,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 251.46 118.11 0)
+			(at 260.35 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
