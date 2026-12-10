@@ -3437,6 +3437,30 @@
 		)
 	)
 	(rectangle
+		(start 41.402 187.96)
+		(end 68.072 203.2)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0efe01c4-257b-4114-a822-9aeba1f14e56")
+	)
+	(rectangle
+		(start 12.7 187.96)
+		(end 39.37 203.2)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8ec12773-0161-4d08-a001-62e17731ddd9")
+	)
+	(rectangle
 		(start 105.664 44.45)
 		(end 163.068 89.408)
 		(stroke
@@ -3471,6 +3495,19 @@
 			(type none)
 		)
 		(uuid "ec1ca244-186f-4690-9b65-8595b091cc37")
+	)
+	(text "I2C1 Bus Test Points"
+		(exclude_from_sim no)
+		(at 41.91 188.976 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "0f687e7d-2a09-4196-a03b-edf8f2260361")
 	)
 	(text "12MHz Crystal"
 		(exclude_from_sim no)
@@ -3543,8 +3580,21 @@
 		)
 		(uuid "bd808e53-d4de-40b7-b239-e2675bdba61f")
 	)
+	(text "I2C0 Bus Test Points"
+		(exclude_from_sim no)
+		(at 13.208 188.976 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "f4d16ed3-19e2-48b0-8655-20ea6c362ce8")
+	)
 	(junction
-		(at 405.13 48.26)
+		(at 300.99 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0067a644-5d7a-464f-9174-6a76a31385b3")
@@ -3628,7 +3678,7 @@
 		(uuid "4a9d939b-fd1b-43de-a463-35d09a537d00")
 	)
 	(junction
-		(at 420.37 53.34)
+		(at 316.23 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4e173555-b1d6-4a1c-b50a-14bec5ee8da1")
@@ -3670,7 +3720,7 @@
 		(uuid "655a55f7-685c-43fa-9aaa-3ca852544b35")
 	)
 	(junction
-		(at 417.83 50.8)
+		(at 313.69 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6afe991c-551c-4cb1-9c1a-bad0edb676e5")
@@ -3700,7 +3750,7 @@
 		(uuid "75f5fe47-a1a0-4d55-96e7-6da185eef8ee")
 	)
 	(junction
-		(at 403.86 34.29)
+		(at 299.72 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7758d405-8057-4657-93c1-8e072b905f0a")
@@ -3748,7 +3798,7 @@
 		(uuid "a66ebbf8-6846-4402-b873-c3a7c2fa2eb2")
 	)
 	(junction
-		(at 402.59 45.72)
+		(at 298.45 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "adaad504-245d-4fb7-871c-7d5491e00ffb")
@@ -3826,7 +3876,7 @@
 		(uuid "f210256b-57ee-4ae2-af54-a64e863d57e9")
 	)
 	(junction
-		(at 419.1 34.29)
+		(at 314.96 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f5432837-493f-449c-911d-bf6919d32a17")
@@ -3907,7 +3957,7 @@
 	)
 	(wire
 		(pts
-			(xy 417.83 43.18) (xy 417.83 50.8)
+			(xy 313.69 104.14) (xy 313.69 111.76)
 		)
 		(stroke
 			(width 0)
@@ -4127,7 +4177,7 @@
 	)
 	(wire
 		(pts
-			(xy 420.37 35.56) (xy 420.37 34.29)
+			(xy 316.23 96.52) (xy 316.23 95.25)
 		)
 		(stroke
 			(width 0)
@@ -4247,7 +4297,7 @@
 	)
 	(wire
 		(pts
-			(xy 420.37 53.34) (xy 424.18 53.34)
+			(xy 316.23 114.3) (xy 320.04 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4337,7 +4387,7 @@
 	)
 	(wire
 		(pts
-			(xy 405.13 43.18) (xy 405.13 48.26)
+			(xy 300.99 104.14) (xy 300.99 109.22)
 		)
 		(stroke
 			(width 0)
@@ -4387,7 +4437,7 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 53.34) (xy 420.37 53.34)
+			(xy 256.54 114.3) (xy 316.23 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4397,7 +4447,7 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 48.26) (xy 405.13 48.26)
+			(xy 256.54 109.22) (xy 300.99 109.22)
 		)
 		(stroke
 			(width 0)
@@ -4487,7 +4537,7 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 45.72) (xy 402.59 45.72)
+			(xy 256.54 106.68) (xy 298.45 106.68)
 		)
 		(stroke
 			(width 0)
@@ -4517,7 +4567,7 @@
 	)
 	(wire
 		(pts
-			(xy 403.86 33.02) (xy 403.86 34.29)
+			(xy 299.72 93.98) (xy 299.72 95.25)
 		)
 		(stroke
 			(width 0)
@@ -4607,7 +4657,7 @@
 	)
 	(wire
 		(pts
-			(xy 417.83 50.8) (xy 424.18 50.8)
+			(xy 313.69 111.76) (xy 320.04 111.76)
 		)
 		(stroke
 			(width 0)
@@ -4677,7 +4727,7 @@
 	)
 	(wire
 		(pts
-			(xy 405.13 35.56) (xy 405.13 34.29)
+			(xy 300.99 96.52) (xy 300.99 95.25)
 		)
 		(stroke
 			(width 0)
@@ -4747,7 +4797,7 @@
 	)
 	(wire
 		(pts
-			(xy 420.37 34.29) (xy 419.1 34.29)
+			(xy 316.23 95.25) (xy 314.96 95.25)
 		)
 		(stroke
 			(width 0)
@@ -4847,7 +4897,7 @@
 	)
 	(wire
 		(pts
-			(xy 419.1 33.02) (xy 419.1 34.29)
+			(xy 314.96 93.98) (xy 314.96 95.25)
 		)
 		(stroke
 			(width 0)
@@ -4877,7 +4927,7 @@
 	)
 	(wire
 		(pts
-			(xy 402.59 45.72) (xy 424.18 45.72)
+			(xy 298.45 106.68) (xy 320.04 106.68)
 		)
 		(stroke
 			(width 0)
@@ -5017,7 +5067,7 @@
 	)
 	(wire
 		(pts
-			(xy 402.59 35.56) (xy 402.59 34.29)
+			(xy 298.45 96.52) (xy 298.45 95.25)
 		)
 		(stroke
 			(width 0)
@@ -5097,7 +5147,7 @@
 	)
 	(wire
 		(pts
-			(xy 420.37 43.18) (xy 420.37 53.34)
+			(xy 316.23 104.14) (xy 316.23 114.3)
 		)
 		(stroke
 			(width 0)
@@ -5117,7 +5167,7 @@
 	)
 	(wire
 		(pts
-			(xy 402.59 34.29) (xy 403.86 34.29)
+			(xy 298.45 95.25) (xy 299.72 95.25)
 		)
 		(stroke
 			(width 0)
@@ -5137,7 +5187,7 @@
 	)
 	(wire
 		(pts
-			(xy 402.59 43.18) (xy 402.59 45.72)
+			(xy 298.45 104.14) (xy 298.45 106.68)
 		)
 		(stroke
 			(width 0)
@@ -5157,7 +5207,7 @@
 	)
 	(wire
 		(pts
-			(xy 417.83 34.29) (xy 417.83 35.56)
+			(xy 313.69 95.25) (xy 313.69 96.52)
 		)
 		(stroke
 			(width 0)
@@ -5227,7 +5277,7 @@
 	)
 	(wire
 		(pts
-			(xy 403.86 34.29) (xy 405.13 34.29)
+			(xy 299.72 95.25) (xy 300.99 95.25)
 		)
 		(stroke
 			(width 0)
@@ -5267,7 +5317,7 @@
 	)
 	(wire
 		(pts
-			(xy 419.1 34.29) (xy 417.83 34.29)
+			(xy 314.96 95.25) (xy 313.69 95.25)
 		)
 		(stroke
 			(width 0)
@@ -5297,7 +5347,7 @@
 	)
 	(wire
 		(pts
-			(xy 405.13 48.26) (xy 424.18 48.26)
+			(xy 300.99 109.22) (xy 320.04 109.22)
 		)
 		(stroke
 			(width 0)
@@ -5577,7 +5627,7 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 50.8) (xy 417.83 50.8)
+			(xy 256.54 111.76) (xy 313.69 111.76)
 		)
 		(stroke
 			(width 0)
@@ -9077,7 +9127,7 @@
 	)
 	(hierarchical_label "I2C0_SCL"
 		(shape bidirectional)
-		(at 424.18 48.26 0)
+		(at 320.04 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9088,7 +9138,7 @@
 	)
 	(hierarchical_label "I2C0_SDA"
 		(shape bidirectional)
-		(at 26.67 195.58 0)
+		(at 27.94 195.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9099,7 +9149,7 @@
 	)
 	(hierarchical_label "I2C1_SDA"
 		(shape bidirectional)
-		(at 424.18 50.8 0)
+		(at 320.04 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9110,7 +9160,7 @@
 	)
 	(hierarchical_label "I2C1_SCL"
 		(shape bidirectional)
-		(at 424.18 53.34 0)
+		(at 320.04 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9121,7 +9171,7 @@
 	)
 	(hierarchical_label "I2C1_SDA"
 		(shape bidirectional)
-		(at 52.07 195.58 0)
+		(at 55.88 195.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9132,7 +9182,7 @@
 	)
 	(hierarchical_label "I2C1_SCL"
 		(shape bidirectional)
-		(at 52.07 200.66 0)
+		(at 55.88 200.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9143,7 +9193,7 @@
 	)
 	(hierarchical_label "I2C0_SCL"
 		(shape bidirectional)
-		(at 26.67 200.66 0)
+		(at 27.94 200.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9154,7 +9204,7 @@
 	)
 	(hierarchical_label "I2C0_SDA"
 		(shape bidirectional)
-		(at 424.18 45.72 0)
+		(at 320.04 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9243,7 +9293,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 403.86 33.02 0)
+		(at 299.72 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9254,7 +9304,7 @@
 		(fields_autoplaced yes)
 		(uuid "0a9fa6ed-99d5-4a53-9f2f-89f211139375")
 		(property "Reference" "#PWR019"
-			(at 403.86 36.83 0)
+			(at 299.72 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9265,7 +9315,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 403.86 27.94 0)
+			(at 299.72 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9275,7 +9325,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 403.86 33.02 0)
+			(at 299.72 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9286,7 +9336,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 403.86 33.02 0)
+			(at 299.72 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9297,7 +9347,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 403.86 33.02 0)
+			(at 299.72 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9403,7 +9453,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 402.59 39.37 180)
+		(at 298.45 100.33 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9413,7 +9463,7 @@
 		(dnp no)
 		(uuid "0be1ef38-6fef-4f6d-914c-509b6b5ef679")
 		(property "Reference" "R12"
-			(at 399.415 39.243 0)
+			(at 295.275 100.203 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9423,7 +9473,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 402.59 39.116 90)
+			(at 298.45 100.076 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9433,7 +9483,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 404.368 39.37 90)
+			(at 300.228 100.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9444,7 +9494,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 402.59 39.37 0)
+			(at 298.45 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9455,7 +9505,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 402.59 39.37 0)
+			(at 298.45 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9569,7 +9619,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 26.67 200.66 90)
+		(at 27.94 200.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9579,7 +9629,7 @@
 		(dnp no)
 		(uuid "1098507c-14ba-4088-857a-6c6e0973b570")
 		(property "Reference" "TP2"
-			(at 21.844 199.39 90)
+			(at 23.114 199.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9590,7 +9640,7 @@
 			)
 		)
 		(property "Value" "I2C0_SCL"
-			(at 21.844 201.93 90)
+			(at 23.114 201.93 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9600,8 +9650,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 26.67 195.58 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 27.94 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9612,7 +9662,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 195.58 0)
+			(at 27.94 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9623,7 +9673,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 26.67 200.66 0)
+			(at 27.94 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9808,7 +9858,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 52.07 200.66 90)
+		(at 55.88 200.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9818,7 +9868,7 @@
 		(dnp no)
 		(uuid "13ff1bd9-ab5d-4744-942d-5fae2a38ca9e")
 		(property "Reference" "TP4"
-			(at 47.244 199.39 90)
+			(at 51.054 199.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9829,7 +9879,7 @@
 			)
 		)
 		(property "Value" "I2C1_SCL"
-			(at 47.244 201.93 90)
+			(at 51.054 201.93 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9840,7 +9890,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 52.07 195.58 0)
+			(at 55.88 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9851,7 +9901,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 195.58 0)
+			(at 55.88 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9862,7 +9912,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 52.07 200.66 0)
+			(at 55.88 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10448,7 +10498,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 420.37 39.37 180)
+		(at 316.23 100.33 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10458,7 +10508,7 @@
 		(dnp no)
 		(uuid "2b97a7ec-13ff-432f-9b83-c52d1bb73d1d")
 		(property "Reference" "R15"
-			(at 423.545 39.497 0)
+			(at 319.405 100.457 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10468,7 +10518,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 420.37 39.116 90)
+			(at 316.23 100.076 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10478,7 +10528,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 422.148 39.37 90)
+			(at 318.008 100.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10489,7 +10539,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 420.37 39.37 0)
+			(at 316.23 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10500,7 +10550,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 420.37 39.37 0)
+			(at 316.23 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10976,7 +11026,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 26.67 195.58 90)
+		(at 27.94 195.58 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10986,7 +11036,7 @@
 		(dnp no)
 		(uuid "59e942a1-adb1-4acf-8d67-18058057f4e8")
 		(property "Reference" "TP1"
-			(at 21.844 194.31 90)
+			(at 23.114 194.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10997,7 +11047,7 @@
 			)
 		)
 		(property "Value" "I2C0_SDA"
-			(at 21.844 196.85 90)
+			(at 23.114 196.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11007,8 +11057,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 26.67 190.5 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 27.94 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11019,7 +11069,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 190.5 0)
+			(at 27.94 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11030,7 +11080,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 26.67 195.58 0)
+			(at 27.94 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12232,7 +12282,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 417.83 39.37 180)
+		(at 313.69 100.33 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12242,7 +12292,7 @@
 		(dnp no)
 		(uuid "a62c0eb7-e9e8-48a8-bc41-04fcbcf9c6a8")
 		(property "Reference" "R14"
-			(at 414.655 39.243 0)
+			(at 310.515 100.203 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12252,7 +12302,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 417.83 39.116 90)
+			(at 313.69 100.076 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12262,7 +12312,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 419.608 39.37 90)
+			(at 315.468 100.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12273,7 +12323,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 417.83 39.37 0)
+			(at 313.69 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12284,7 +12334,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 417.83 39.37 0)
+			(at 313.69 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12544,7 +12594,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 419.1 33.02 0)
+		(at 314.96 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12555,7 +12605,7 @@
 		(fields_autoplaced yes)
 		(uuid "c0a2deca-7e7e-427a-8377-9a18ae15a701")
 		(property "Reference" "#PWR030"
-			(at 419.1 36.83 0)
+			(at 314.96 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12566,7 +12616,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 419.1 27.94 0)
+			(at 314.96 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12576,7 +12626,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 419.1 33.02 0)
+			(at 314.96 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12587,7 +12637,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 419.1 33.02 0)
+			(at 314.96 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12598,7 +12648,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 419.1 33.02 0)
+			(at 314.96 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12622,7 +12672,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 52.07 195.58 90)
+		(at 55.88 195.58 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12632,7 +12682,7 @@
 		(dnp no)
 		(uuid "c65eb714-527f-48d2-b5ad-65f1b4ad641d")
 		(property "Reference" "TP3"
-			(at 47.244 194.31 90)
+			(at 51.054 194.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12643,7 +12693,7 @@
 			)
 		)
 		(property "Value" "I2C1_SDA"
-			(at 47.244 196.85 90)
+			(at 51.054 196.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12653,8 +12703,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 52.07 190.5 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 55.88 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12665,7 +12715,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 190.5 0)
+			(at 55.88 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12676,7 +12726,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 52.07 195.58 0)
+			(at 55.88 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13507,7 +13557,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 405.13 39.37 180)
+		(at 300.99 100.33 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13517,7 +13567,7 @@
 		(dnp no)
 		(uuid "e81bd64e-f361-4d8e-a3aa-dd65a3cda2cb")
 		(property "Reference" "R13"
-			(at 408.305 39.497 0)
+			(at 304.165 100.457 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13527,7 +13577,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 405.13 39.116 90)
+			(at 300.99 100.076 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13537,7 +13587,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 406.908 39.37 90)
+			(at 302.768 100.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13548,7 +13598,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 405.13 39.37 0)
+			(at 300.99 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13559,7 +13609,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 405.13 39.37 0)
+			(at 300.99 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

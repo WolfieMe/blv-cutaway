@@ -250,107 +250,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(junction
-		(at 173.99 189.23)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1179061e-50b3-41c7-845f-77bdd881528c")
-	)
-	(junction
-		(at 173.99 179.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "33cef987-c0c5-425d-abb0-4d97208e7770")
-	)
-	(junction
-		(at 173.99 184.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d6d9847c-635b-4c96-8759-233593b34c38")
-	)
-	(wire
-		(pts
-			(xy 173.99 191.77) (xy 173.99 189.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e739f0e-5b9b-4c0f-b7df-da77d45d8666")
-	)
-	(wire
-		(pts
-			(xy 171.45 179.07) (xy 173.99 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a9cb261-3b11-44c2-824b-c6473ca91263")
-	)
-	(wire
-		(pts
-			(xy 173.99 179.07) (xy 173.99 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20765e29-023f-4eb1-889f-544b99bddfe3")
-	)
-	(wire
-		(pts
-			(xy 171.45 173.99) (xy 173.99 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ed73672-f22d-435a-bdf5-90a0c5b4f961")
-	)
-	(wire
-		(pts
-			(xy 171.45 189.23) (xy 173.99 189.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5635b397-4cc6-4937-8161-35b536884168")
-	)
-	(wire
-		(pts
-			(xy 173.99 184.15) (xy 173.99 189.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9abcd76f-1f53-4819-8035-5cfef4c3201c")
-	)
-	(wire
-		(pts
-			(xy 171.45 184.15) (xy 173.99 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ae1d94e-af85-45af-9bf7-c3dee479dd93")
-	)
-	(wire
-		(pts
-			(xy 173.99 173.99) (xy 173.99 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f11e490d-a24a-42b2-92b5-74195fe38f7e")
-	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 168.91 189.23 90)
+		(at 129.54 190.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -358,31 +260,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2783592a-91ac-496d-bb3e-93f821bc9cef")
-		(property "Reference" "H4"
-			(at 165.1 190.5 90)
+		(uuid "273911f9-1fa2-4911-a595-f6cad68b0283")
+		(property "Reference" "H2"
+			(at 129.54 186.182 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 165.1 187.96 90)
+			(at 129.54 183.642 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 168.91 189.23 0)
+			(at 129.54 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -393,7 +293,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 189.23 0)
+			(at 129.54 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -404,7 +304,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 168.91 189.23 0)
+			(at 129.54 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -415,7 +315,83 @@
 			)
 		)
 		(pin "1"
-			(uuid "21407145-6b4a-41f1-ae2d-50a00cbe6cd5")
+			(uuid "08e262bd-f28d-4985-ba0d-3094a35436a8")
+		)
+		(instances
+			(project "BLV_Cutaway"
+				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 167.64 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3173968e-55f6-4bcf-b8d0-bad897558c64")
+		(property "Reference" "H4"
+			(at 167.64 186.182 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 167.64 183.642 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 167.64 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 167.64 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b7537478-d45f-4331-a8b5-11d794da2bfb")
 		)
 		(instances
 			(project "BLV_Cutaway"
@@ -428,7 +404,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 173.99 191.77 0)
+		(at 110.49 193.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -438,7 +414,7 @@
 		(dnp no)
 		(uuid "322d7cfe-ca51-45e1-8426-241d04d34710")
 		(property "Reference" "#PWR038"
-			(at 173.99 198.12 0)
+			(at 110.49 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -449,7 +425,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 173.99 195.58 0)
+			(at 110.49 196.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -459,7 +435,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 191.77 0)
+			(at 110.49 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -470,7 +446,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 191.77 0)
+			(at 110.49 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -481,7 +457,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 173.99 191.77 0)
+			(at 110.49 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -504,40 +480,39 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 168.91 179.07 90)
+		(lib_id "power:GND")
+		(at 129.54 193.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "44f778ee-0503-4eee-98cb-ea11da1a1269")
-		(property "Reference" "H2"
-			(at 165.1 180.34 90)
+		(uuid "326f590a-3ee1-4a16-91d3-ec9e24b71227")
+		(property "Reference" "#PWR045"
+			(at 129.54 199.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "MountingHole_Pad"
-			(at 165.1 177.8 90)
+		(property "Value" "GND"
+			(at 129.54 196.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 168.91 179.07 0)
+			(at 129.54 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -548,7 +523,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 179.07 0)
+			(at 129.54 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -558,8 +533,8 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole with connection"
-			(at 168.91 179.07 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 129.54 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -570,52 +545,51 @@
 			)
 		)
 		(pin "1"
-			(uuid "bada0e8c-6b1d-4505-b62f-0598df32a037")
+			(uuid "a771affd-abe4-4423-9831-78f7b8ab8a1f")
 		)
 		(instances
 			(project "BLV_Cutaway"
 				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7"
-					(reference "H2")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 168.91 184.15 90)
+		(lib_id "power:GND")
+		(at 167.64 193.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "597c2156-00f9-4edc-ae25-8cd71f668715")
-		(property "Reference" "H3"
-			(at 165.1 185.42 90)
+		(uuid "5ccd371b-0e51-4068-a259-4a58c1c74f9a")
+		(property "Reference" "#PWR047"
+			(at 167.64 199.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "MountingHole_Pad"
-			(at 165.1 182.88 90)
+		(property "Value" "GND"
+			(at 167.64 196.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 168.91 184.15 0)
+			(at 167.64 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -626,7 +600,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 184.15 0)
+			(at 167.64 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -636,8 +610,8 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole with connection"
-			(at 168.91 184.15 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 167.64 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -648,12 +622,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "d7be94c3-8098-4046-a976-1a6b23c6166f")
+			(uuid "b60eb107-6c8b-4d6b-a208-7fad044b9dd4")
 		)
 		(instances
 			(project "BLV_Cutaway"
 				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7"
-					(reference "H3")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -661,7 +635,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 168.91 173.99 90)
+		(at 110.49 190.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -671,29 +645,27 @@
 		(dnp no)
 		(uuid "919c80ea-b994-4ffd-8b54-a101a4d13b88")
 		(property "Reference" "H1"
-			(at 165.1 175.26 90)
+			(at 110.49 186.182 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 165.1 172.72 90)
+			(at 110.49 183.642 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 168.91 173.99 0)
+			(at 110.49 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -704,7 +676,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 173.99 0)
+			(at 110.49 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -715,7 +687,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 168.91 173.99 0)
+			(at 110.49 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -732,6 +704,159 @@
 			(project "BLV_Cutaway"
 				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7"
 					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 148.59 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d56c7e4-99f3-4258-b2cc-a9a33b805b8b")
+		(property "Reference" "H3"
+			(at 148.59 186.182 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 148.59 183.642 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 148.59 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "de9b8328-0afc-403b-b508-365bf7e9f0f3")
+		)
+		(instances
+			(project "BLV_Cutaway"
+				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 148.59 193.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f08a847a-e403-47f5-8ee8-83cddd8411e4")
+		(property "Reference" "#PWR046"
+			(at 148.59 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 148.59 196.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 148.59 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58f41ec1-1733-4533-9ef6-3857d0c66617")
+		)
+		(instances
+			(project "BLV_Cutaway"
+				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7"
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
