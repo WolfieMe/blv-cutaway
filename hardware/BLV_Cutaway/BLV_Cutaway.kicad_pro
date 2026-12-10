@@ -656,7 +656,7 @@
         "uuid": "80a23bfb-aae0-4207-bdfe-0eafbda2f7c7"
       }
     ],
-    "used_designators": "R12-17,BT2,#PWR19-31,C17-21,U4-8",
+    "used_designators": "TP2-5,L2,#PWR19,#PWR30,#PWR33-42,R12-15,R18-19,U7,U9,C22-26,SW4,H1-4",
     "variants": []
   },
   "sheets": [
@@ -679,6 +679,14 @@
     [
       "32a6ffe4-fc14-461f-a9b5-9705ecbe0aac",
       "Sensors"
+    ],
+    [
+      "9aaa978d-8f25-473e-ab00-a2d5dc068f4c",
+      "Motor"
+    ],
+    [
+      "48e07623-90a2-4c0b-b7c6-79377fbad38f",
+      "Micro SD Card"
     ]
   ],
   "text_variables": {},

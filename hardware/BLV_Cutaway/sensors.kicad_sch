@@ -5,7 +5,9 @@
 	(uuid "eef70267-05e4-44e1-b4c0-eeb732c0ae76")
 	(paper "A4")
 	(title_block
+		(title "BLV Cutaway")
 		(date "2026-10-29")
+		(rev "1")
 		(company "Bronco S.T.A.R.")
 	)
 	(lib_symbols)
