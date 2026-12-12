@@ -147,60 +147,38 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Motor:Motor_Servo"
+		(symbol "B3B-XH-A:B3B-XH-A"
 			(pin_names
-				(offset 0.0254)
+				(offset 1.016)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "M"
-				(at -5.08 4.445 0)
+			(property "Reference" "J"
+				(at -2.54 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify left bottom)
 				)
 			)
-			(property "Value" "Motor_Servo"
-				(at -5.08 -4.064 0)
+			(property "Value" "B3B-XH-A"
+				(at -2.54 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify left bottom)
 				)
 			)
-			(property "Footprint" ""
-				(at 0 -4.826 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "http://forums.parallax.com/uploads/attachments/46831/74481.png"
-				(at 0 -4.826 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Servo Motor (Futaba, HiTec, JR connector)"
+			(property "Footprint" "B3B-XH-A:JST_B3B-XH-A"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -209,9 +187,10 @@
 					(font
 						(size 1.27 1.27)
 					)
+					(justify bottom)
 				)
 			)
-			(property "ki_keywords" "Servo Motor"
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/B3B-XH-A_JST.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -220,9 +199,10 @@
 					(font
 						(size 1.27 1.27)
 					)
+					(justify bottom)
 				)
 			)
-			(property "ki_fp_filters" "PinHeader*P2.54mm*"
+			(property "Description" "Connector Header Through Hole 3 position 0.098\" (2.50mm)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -231,94 +211,97 @@
 					(font
 						(size 1.27 1.27)
 					)
+					(justify bottom)
 				)
 			)
-			(symbol "Motor_Servo_0_1"
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/B3B-XH-A_JST.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "JST Sales"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "7.00 mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "B3B-XH-A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "PARTREV" "7/4/21"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/B3B-XH-A/JST/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "B3B-XH-A_0_0"
 				(polyline
 					(pts
-						(xy 2.413 1.778) (xy 1.905 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.413 1.778) (xy 2.286 1.397)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.413 -1.778) (xy 2.032 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.413 -1.778) (xy 2.286 -1.397)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 2.413 -1.778)
-					(mid 1.2406 0)
-					(end 2.413 1.778)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 3.175 0)
-					(radius 0.1778)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 3.175 0)
-					(radius 1.4224)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 3.556) (xy -5.08 3.556) (xy -5.08 -3.556) (xy 6.35 -3.556) (xy 6.35 1.524)
+						(xy -3.81 3.81) (xy -3.81 -3.81)
 					)
 					(stroke
 						(width 0.254)
@@ -328,11 +311,12 @@
 						(type none)
 					)
 				)
-				(circle
-					(center 5.969 2.794)
-					(radius 0.127)
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -2.54 5.08)
+					)
 					(stroke
-						(width 0)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -341,44 +325,55 @@
 				)
 				(polyline
 					(pts
-						(xy 6.35 4.445) (xy 2.54 1.27)
+						(xy -3.81 -3.81) (xy -2.54 -5.08)
 					)
 					(stroke
-						(width 0)
+						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(circle
-					(center 6.477 3.302)
-					(radius 0.127)
+				(rectangle
+					(start -3.175 2.2225)
+					(end -1.5875 2.8575)
 					(stroke
-						(width 0)
+						(width 0.1)
 						(type default)
 					)
 					(fill
-						(type none)
+						(type outline)
 					)
 				)
-				(arc
-					(start 6.35 4.445)
-					(mid 7.4487 4.2737)
-					(end 7.62 3.175)
+				(rectangle
+					(start -3.175 -0.3175)
+					(end -1.5875 0.3175)
 					(stroke
-						(width 0)
+						(width 0.1)
 						(type default)
 					)
 					(fill
-						(type none)
+						(type outline)
 					)
 				)
-				(circle
-					(center 6.985 3.81)
-					(radius 0.127)
+				(rectangle
+					(start -3.175 -2.8575)
+					(end -1.5875 -2.2225)
 					(stroke
-						(width 0)
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -5.08) (xy 3.81 -5.08)
+					)
+					(stroke
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -387,68 +382,78 @@
 				)
 				(polyline
 					(pts
-						(xy 7.62 3.175) (xy 4.191 -1.016)
+						(xy 3.81 5.08) (xy -2.54 5.08)
 					)
 					(stroke
-						(width 0)
+						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-			)
-			(symbol "Motor_Servo_1_1"
+				(polyline
+					(pts
+						(xy 3.81 -5.08) (xy 3.81 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(pin passive line
 					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "PWM"
+					(length 5.08)
+					(name "1"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
 				(pin passive line
 					(at -7.62 0 0)
-					(length 2.54)
-					(name "+"
+					(length 5.08)
+					(name "2"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
 				(pin passive line
 					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "-"
+					(length 5.08)
+					(name "3"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "3"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -574,7 +579,7 @@
 	)
 	(text "Connect to a GPIO Pin"
 		(exclude_from_sim no)
-		(at 61.976 64.262 0)
+		(at 109.982 56.388 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -586,134 +591,57 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 69.85) (xy 93.98 69.85)
+			(xy 92.71 62.23) (xy 92.71 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0db84d4a-f4af-4845-80d9-00526512de5a")
+		(uuid "3d4c61cc-7c84-4880-acf7-1fee5ac5fbbf")
 	)
 	(wire
 		(pts
-			(xy 96.52 67.31) (xy 93.98 67.31)
+			(xy 92.71 53.34) (xy 92.71 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "15ec32e0-22d3-428f-a32e-1de5008ac22b")
+		(uuid "4c7a33d4-ad3a-49b2-b632-3abe65f46fe2")
 	)
 	(wire
 		(pts
-			(xy 93.98 63.5) (xy 93.98 67.31)
+			(xy 88.9 57.15) (xy 105.41 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7404eb10-16b8-4291-8840-86affb24163f")
+		(uuid "51e1dd43-9aa5-4322-afd0-7a628dfe0ca4")
 	)
 	(wire
 		(pts
-			(xy 93.98 69.85) (xy 93.98 72.39)
+			(xy 88.9 59.69) (xy 92.71 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cddb579a-3684-4368-99c8-abde04642e92")
+		(uuid "820571a7-2be3-48bf-b6ce-a5ec33434656")
 	)
 	(wire
 		(pts
-			(xy 86.36 64.77) (xy 96.52 64.77)
+			(xy 88.9 62.23) (xy 92.71 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d0e30230-b8c3-4505-84b8-130484e1310b")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 93.98 72.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "037ed5e4-b7e6-435e-b42a-cb8fb44e9ca1")
-		(property "Reference" "#PWR051"
-			(at 93.98 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 93.98 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 93.98 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 93.98 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "493eeef0-b938-455a-938e-58da1e6b1740")
-		)
-		(instances
-			(project "BLV_Cutaway"
-				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/9aaa978d-8f25-473e-ab00-a2d5dc068f4c"
-					(reference "#PWR051")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "a6f7d3c7-c83e-4e4f-89fc-73e3c4473714")
 	)
 	(symbol
 		(lib_id "1_ECE_2300L_Components:+5V")
-		(at 93.98 63.5 0)
+		(at 92.71 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -721,9 +649,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0ce61c6e-1a59-4f22-a491-1544f4c9b310")
-		(property "Reference" "#PWR052"
-			(at 93.98 67.31 0)
+		(uuid "020046cf-7d7c-4963-b6ee-89164ed6f656")
+		(property "Reference" "#PWR060"
+			(at 92.71 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -734,7 +662,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 93.98 59.944 0)
+			(at 92.71 49.784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -744,7 +672,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 93.98 63.5 0)
+			(at 92.71 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -755,7 +683,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 63.5 0)
+			(at 92.71 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -766,7 +694,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 93.98 63.5 0)
+			(at 92.71 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -777,20 +705,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "87b2b398-9387-4356-bdaa-8f525cd639f9")
+			(uuid "66bc64fa-8d56-4984-9ff3-321e8ebc8bd9")
 		)
 		(instances
 			(project "BLV_Cutaway"
 				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/9aaa978d-8f25-473e-ab00-a2d5dc068f4c"
-					(reference "#PWR052")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Motor:Motor_Servo")
-		(at 104.14 67.31 0)
+		(lib_id "B3B-XH-A:B3B-XH-A")
+		(at 81.28 59.69 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -799,31 +727,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f062e470-2de4-4f02-87ff-7ecab69f2303")
-		(property "Reference" "M1"
-			(at 113.03 65.6068 0)
+		(uuid "1e716dd4-de2f-4faf-a6da-1ee87455fb61")
+		(property "Reference" "J3"
+			(at 81.28 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "MG995_Servo_Motor"
-			(at 113.03 68.1468 0)
+		(property "Value" "B3B-XH-A"
+			(at 81.28 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 104.14 72.136 0)
+		(property "Footprint" "B3B-XH-A:JST_B3B-XH-A"
+			(at 81.28 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -831,10 +757,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Datasheet" "http://forums.parallax.com/uploads/attachments/46831/74481.png"
-			(at 104.14 72.136 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/B3B-XH-A_JST.pdf"
+			(at 81.28 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -842,10 +769,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Description" "Servo Motor (Futaba, HiTec, JR connector)"
-			(at 104.14 67.31 0)
+		(property "Description" "Connector Header Through Hole 3 position 0.098\" (2.50mm)"
+			(at 81.28 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -853,21 +781,183 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(pin "3"
-			(uuid "cb9346ba-43f5-4ffa-b54d-998cbaaf3aea")
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/B3B-XH-A_JST.pdf"
+			(at 81.28 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "JST Sales"
+			(at 81.28 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.00 mm"
+			(at 81.28 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "B3B-XH-A"
+			(at 81.28 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "7/4/21"
+			(at 81.28 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/B3B-XH-A/JST/view-part/"
+			(at 81.28 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 81.28 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
 		)
 		(pin "2"
-			(uuid "802f1bf0-14aa-4034-800c-5fe24cd4f007")
+			(uuid "0e3bbfab-0ce8-4747-8711-be95b7be4596")
+		)
+		(pin "3"
+			(uuid "a3b1d7ec-af48-4104-9a67-a34975ad4c82")
 		)
 		(pin "1"
-			(uuid "950a0ffe-7b76-45a0-939e-6d1aac4f05ef")
+			(uuid "e42ff58a-27aa-4bf2-b6ef-0dc6241741ae")
 		)
 		(instances
 			(project "BLV_Cutaway"
 				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/9aaa978d-8f25-473e-ab00-a2d5dc068f4c"
-					(reference "M1")
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 92.71 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "87817953-8b4d-4c5a-9ab5-6a5a7ff33fc9")
+		(property "Reference" "#PWR059"
+			(at 92.71 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 92.71 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 92.71 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "448e0d9f-a1f4-4020-b0a1-5a90a3b7cbbf")
+		)
+		(instances
+			(project "BLV_Cutaway"
+				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/9aaa978d-8f25-473e-ab00-a2d5dc068f4c"
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)

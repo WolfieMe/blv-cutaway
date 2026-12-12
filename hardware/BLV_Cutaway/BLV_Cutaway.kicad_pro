@@ -615,7 +615,7 @@
       "default_line_thickness": 6.0,
       "default_text_size": 50.0,
       "field_names": [],
-      "hop_over_size_choice": 0,
+      "hop_over_size_choice": 3,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
       "intersheets_ref_short": false,
@@ -656,7 +656,7 @@
         "uuid": "80a23bfb-aae0-4207-bdfe-0eafbda2f7c7"
       }
     ],
-    "used_designators": "M1,U9-10,L3,BT2,#PWR2,#PWR43-57,C27-30,H2-5,TP5-7,R18-19",
+    "used_designators": "Q1-3,Q32,U11,C26,C31,R21-22,#PWR26,#PWR42",
     "variants": []
   },
   "sheets": [
