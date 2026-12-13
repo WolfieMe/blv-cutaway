@@ -656,7 +656,7 @@
         "uuid": "80a23bfb-aae0-4207-bdfe-0eafbda2f7c7"
       }
     ],
-    "used_designators": "Q1-3,Q32,U11,C26,C31,R21-22,#PWR26,#PWR42",
+    "used_designators": "SIM1",
     "variants": []
   },
   "sheets": [

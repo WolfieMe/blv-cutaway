@@ -5005,9 +5005,9 @@
 		)
 		(uuid "3a64e4e6-fa5f-4630-857d-7bcb00375463")
 	)
-	(text "NEED TO CHANGE PRIORITY TO BATTIERES\nADD BREAKOUT FOR POWER SUPPLY INPUT"
+	(text "ADD BREAKOUT FOR POWER SUPPLY INPUT"
 		(exclude_from_sim no)
-		(at -34.036 155.194 0)
+		(at 152.654 121.158 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -10754,7 +10754,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "0.1u"
 			(at 177.8 30.4862 0)
 			(show_name no)
 			(do_not_autoplace no)
