@@ -11,6 +11,425 @@
 		(company "Bronco S.T.A.R.")
 	)
 	(lib_symbols
+		(symbol "DS3231SN#_1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U14"
+				(at 0 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "DS3231SN#"
+				(at 0 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "EasyEDA2KiCadLib:SOIC-16_L10.3-W7.5-P1.27-LS10.3-BL"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/Real-time-Clocks_MAXIM_DS3231SN_DS3231SN_C9866.html"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Extremely Accurate I2C-Integrated Real-Time ClockTCXOCrystal, 16-Pin SO, -40 to 85 degC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "ADI(亚德诺)/MAXIM(美信)"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "DS3231SN#T&R"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C9866"
+				(at 0 -25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Real-time Clocks (RTC)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DS3231SN#_1_1_1"
+				(rectangle
+					(start -10.16 10.16)
+					(end 10.16 -8.89)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 2.54 180)
+					(length 5.08)
+					(name "32kHz"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 7.62 0)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 7.62 180)
+					(length 5.08)
+					(name "INTSQW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -1.27 180)
+					(length 5.08)
+					(name "RST"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 15.24 -6.35 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 3.81 0)
+					(length 5.08)
+					(name "VBAT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -6.35 0)
+					(length 5.08)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified clock
+					(at -15.24 -3.81 0)
+					(length 5.08)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "DS3231SN#_1_2_1"
+				(rectangle
+					(start -6.35 7.62)
+					(end 6.35 -5.08)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -11.43 5.08 0)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -11.43 2.54 0)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -11.43 0 0)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -11.43 -2.54 0)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 11.43 5.08 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 11.43 2.54 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 11.43 0 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 11.43 -2.54 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C_Small"
 			(pin_numbers
 				(hide yes)
@@ -157,6 +576,425 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "EasyEDA2KiCadLib:DS3231SN#"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U14"
+				(at 0 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "DS3231SN#"
+				(at 0 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "EasyEDA2KiCadLib:SOIC-16_L10.3-W7.5-P1.27-LS10.3-BL"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/Real-time-Clocks_MAXIM_DS3231SN_DS3231SN_C9866.html"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Extremely Accurate I2C-Integrated Real-Time ClockTCXOCrystal, 16-Pin SO, -40 to 85 degC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "ADI(亚德诺)/MAXIM(美信)"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "DS3231SN#T&R"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C9866"
+				(at 0 -25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Real-time Clocks (RTC)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DS3231SN#_1_1"
+				(rectangle
+					(start -10.16 10.16)
+					(end 10.16 -8.89)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 2.54 180)
+					(length 5.08)
+					(name "32kHz"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 7.62 0)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 7.62 180)
+					(length 5.08)
+					(name "INTSQW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -1.27 180)
+					(length 5.08)
+					(name "RST"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 15.24 -6.35 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 3.81 0)
+					(length 5.08)
+					(name "VBAT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -6.35 0)
+					(length 5.08)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified clock
+					(at -15.24 -3.81 0)
+					(length 5.08)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "DS3231SN#_2_1"
+				(rectangle
+					(start -6.35 7.62)
+					(end 6.35 -5.08)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -11.43 5.08 0)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -11.43 2.54 0)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -11.43 0 0)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -11.43 -2.54 0)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 11.43 5.08 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 11.43 2.54 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 11.43 0 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 11.43 -2.54 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -893,6 +1731,249 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Sensor_Pressure:MS5607-02BA"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -6.35 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MS5607-02BA"
+				(at 7.62 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_LGA:LGA-8_3x5mm_P1.25mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Data+Sheet%7FMS5607-02BA03%7FB2%7Fpdf%7FEnglish%7FENG_DS_MS5607-02BA03_B2.pdf%7FCAT-BLPS0035"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Barometric pressure sensor, 20cm resolution, 10 to 1200 mbar, I2C and SPI interface up to 20MHz, LGA-8"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "pressure SPI I2C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LGA*3x5mm*P1.25mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MS5607-02BA_0_1"
+				(rectangle
+					(start -7.62 7.62)
+					(end 7.62 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "MS5607-02BA_1_1"
+				(pin power_in line
+					(at 0 10.16 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "PS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "CSB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(hide yes)
+					(name "CSB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "SDO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "SDI/SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "SCLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -1161,6 +2242,18 @@
 		(uuid "30d3ed50-8b24-4901-9895-2615dd41e986")
 	)
 	(rectangle
+		(start 14.478 68.58)
+		(end 73.152 111.252)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "557ddf8d-7918-469c-b042-6920403a7327")
+	)
+	(rectangle
 		(start 14.986 20.32)
 		(end 82.296 66.548)
 		(stroke
@@ -1171,6 +2264,18 @@
 			(type none)
 		)
 		(uuid "8ed0164a-c18c-43af-b12a-f384da84a89c")
+	)
+	(rectangle
+		(start 169.164 14.732)
+		(end 268.732 52.832)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d9579741-3d01-499c-8d31-5132910b9202")
 	)
 	(rectangle
 		(start 14.478 14.732)
@@ -1186,7 +2291,7 @@
 	)
 	(text "Address\n= 0x1C"
 		(exclude_from_sim no)
-		(at 160.528 45.466 0)
+		(at 160.528 45.974 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1216,6 +2321,16 @@
 		)
 		(uuid "42b74f8f-5044-40c6-9f66-ab79948c2a00")
 	)
+	(text "Address\n= 0x77"
+		(exclude_from_sim no)
+		(at 21.59 98.806 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "447c9ef7-5b45-4060-9020-caf083fc3d32")
+	)
 	(text "3-Axis Magnetometer"
 		(exclude_from_sim no)
 		(at 88.646 21.59 0)
@@ -1231,13 +2346,49 @@
 	)
 	(text "Address\n= 0x6A"
 		(exclude_from_sim no)
-		(at 74.93 43.942 0)
+		(at 74.93 44.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 		(uuid "9a8e7ef3-134d-4dfc-9c9f-48203e107240")
+	)
+	(text "Address\n= 0x68"
+		(exclude_from_sim no)
+		(at 176.022 47.752 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9c036c39-ba30-462f-8bc2-8de20eae2d1c")
+	)
+	(text "RTC (Real Time Clock)"
+		(exclude_from_sim no)
+		(at 169.672 16.002 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.381)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "a61efa30-7239-469a-98ed-0e1349c49fb2")
+	)
+	(text "Pressure and Temperature Sensor"
+		(exclude_from_sim no)
+		(at 15.494 69.85 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.381)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "aa5596e3-3e88-4e38-810d-d94a539c0fb3")
 	)
 	(text "IMU (Inertial Measurement Unit)"
 		(exclude_from_sim no)
@@ -1265,6 +2416,41 @@
 		)
 		(uuid "b4f6339b-0192-4a09-a09d-7d1b17b29249")
 	)
+	(text "May need to select different sensor.\nPressure limit may be too small."
+		(exclude_from_sim no)
+		(at 60.198 83.566 0)
+		(effects
+			(font
+				(size 0.635 0.635)
+				(thickness 0.0794)
+			)
+		)
+		(uuid "cb795f16-7c2c-4749-ae07-070dea5056cf")
+	)
+	(text "No back-up battery connected to VBAT.\nNeed to set Time before each flight."
+		(exclude_from_sim no)
+		(at 248.412 15.494 0)
+		(effects
+			(font
+				(size 0.635 0.635)
+				(thickness 0.0794)
+			)
+			(justify left top)
+		)
+		(uuid "e26e2514-fc61-46f7-8a9b-066874a4623e")
+	)
+	(junction
+		(at 186.69 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0c4c7a5c-3dc6-4b9b-8883-f95aa4aa4415")
+	)
+	(junction
+		(at 236.22 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1263dbe9-c740-4aa0-bbcf-96324095ec28")
+	)
 	(junction
 		(at 105.41 49.53)
 		(diameter 0)
@@ -1276,6 +2462,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "25c397b8-e06d-4005-ae27-7632d590db0f")
+	)
+	(junction
+		(at 186.69 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "39db7a27-369d-4f0b-b3c4-2bd38b997ee3")
+	)
+	(junction
+		(at 264.16 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3b8e6445-afb2-4732-99a9-1cb023458b82")
 	)
 	(junction
 		(at 64.77 53.34)
@@ -1314,16 +2512,68 @@
 		(uuid "76564fa7-acb0-497d-b3b4-b663495a19bc")
 	)
 	(junction
+		(at 49.53 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f8cb6bf-2836-4e40-8ef9-c50453805cf5")
+	)
+	(junction
+		(at 264.16 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a785ea01-5b87-466c-b6d5-e0e8082275f9")
+	)
+	(junction
+		(at 264.16 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a95c06a0-899b-46fe-85b4-db3702df47ec")
+	)
+	(junction
+		(at 36.83 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b66e2dee-2500-4d5e-bb4d-b0512ac30fa1")
+	)
+	(junction
 		(at 64.77 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ca16fecc-752c-4b5b-9d35-518d84eff52f")
 	)
 	(junction
+		(at 36.83 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d499473a-9e0c-4629-9f0a-c93bf4b5fafa")
+	)
+	(junction
+		(at 236.22 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d87ee6ec-ae42-4821-aa72-8a67d25096a5")
+	)
+	(junction
+		(at 236.22 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e036e163-bbb4-421a-8c5d-c9fbdf1feab5")
+	)
+	(junction
 		(at 24.13 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f322df69-9ed4-436d-9785-9ea241c81412")
+	)
+	(junction
+		(at 49.53 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ff2ca454-b8e5-4ae9-a751-b0ca72983402")
+	)
+	(no_connect
+		(at 223.52 30.48)
+		(uuid "080ba206-509e-4061-87b4-35f03cffe4ba")
 	)
 	(no_connect
 		(at 33.02 45.72)
@@ -1338,8 +2588,16 @@
 		(uuid "675c2e3b-60b5-435f-b410-4f8cfb5fb9a7")
 	)
 	(no_connect
+		(at 223.52 39.37)
+		(uuid "68c4d7b7-c14f-409e-844c-d98c419388a5")
+	)
+	(no_connect
 		(at 143.51 49.53)
 		(uuid "6be5ddb4-925d-4b6c-835c-1c18d79a5ae5")
+	)
+	(no_connect
+		(at 39.37 90.17)
+		(uuid "c2d1c9af-0bad-4d69-b97c-7c58ceaa1857")
 	)
 	(no_connect
 		(at 59.69 48.26)
@@ -1348,6 +2606,40 @@
 	(no_connect
 		(at 143.51 52.07)
 		(uuid "ec95539e-0072-4e93-84fb-ccbc43ab7559")
+	)
+	(no_connect
+		(at 223.52 35.56)
+		(uuid "f8ba3f0c-2dae-4206-be30-267a43fbc8a0")
+	)
+	(wire
+		(pts
+			(xy 261.62 33.02) (xy 264.16 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05243bc3-c016-4e4c-abe3-f14a78b9b8b4")
+	)
+	(wire
+		(pts
+			(xy 264.16 38.1) (xy 264.16 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "078aaec1-b014-48a8-9729-c999537f42ad")
+	)
+	(wire
+		(pts
+			(xy 190.5 34.29) (xy 190.5 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0df6a611-c344-4cc8-962e-4a31d8677d6e")
 	)
 	(wire
 		(pts
@@ -1358,6 +2650,26 @@
 			(type default)
 		)
 		(uuid "0fd79a57-1234-4b6c-993f-6815a4f0b5fa")
+	)
+	(wire
+		(pts
+			(xy 31.75 90.17) (xy 31.75 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10096964-9cf0-4c11-a3d5-60be8923a503")
+	)
+	(wire
+		(pts
+			(xy 49.53 80.01) (xy 49.53 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15b89e1e-9672-4bbc-a1f0-f68756f56c1f")
 	)
 	(wire
 		(pts
@@ -1381,6 +2693,36 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 85.09) (xy 31.75 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "265e35e2-76c2-44dc-83c4-473766881740")
+	)
+	(wire
+		(pts
+			(xy 26.67 92.71) (xy 39.37 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26db956f-42cb-454b-93bb-9decd9609208")
+	)
+	(wire
+		(pts
+			(xy 264.16 30.48) (xy 264.16 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ad64637-57a6-45ba-81e6-e71c67e3622d")
+	)
+	(wire
+		(pts
 			(xy 143.51 41.91) (xy 154.94 41.91)
 		)
 		(stroke
@@ -1391,6 +2733,26 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 39.37) (xy 186.69 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30feb9d3-6c31-4376-b26c-e7788da7ded6")
+	)
+	(wire
+		(pts
+			(xy 236.22 35.56) (xy 236.22 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3434e02b-a4b3-4838-8a4c-76cad1273566")
+	)
+	(wire
+		(pts
 			(xy 24.13 52.07) (xy 24.13 48.26)
 		)
 		(stroke
@@ -1398,6 +2760,46 @@
 			(type default)
 		)
 		(uuid "389c55db-ea43-4d2f-a954-c4fa426fb65e")
+	)
+	(wire
+		(pts
+			(xy 193.04 34.29) (xy 190.5 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cd9daea-3397-479f-b494-72d3a380f97d")
+	)
+	(wire
+		(pts
+			(xy 226.06 44.45) (xy 226.06 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d935171-674f-4e2b-a088-caa381bc003a")
+	)
+	(wire
+		(pts
+			(xy 261.62 38.1) (xy 264.16 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "447093a8-503b-432f-9d2d-84eb05ba161f")
+	)
+	(wire
+		(pts
+			(xy 236.22 35.56) (xy 238.76 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45cab2af-6b1f-450a-b173-a67a7314bc16")
 	)
 	(wire
 		(pts
@@ -1431,6 +2833,36 @@
 	)
 	(wire
 		(pts
+			(xy 36.83 104.14) (xy 49.53 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b36a465-b8c5-41f4-9443-0dd7d556b5fd")
+	)
+	(wire
+		(pts
+			(xy 181.61 44.45) (xy 193.04 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b515389-3aa6-4dd7-bc63-9dc85bd65e16")
+	)
+	(wire
+		(pts
+			(xy 36.83 97.79) (xy 36.83 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6203e384-fbf2-485e-a7f9-7a6e168878b8")
+	)
+	(wire
+		(pts
 			(xy 30.48 38.1) (xy 30.48 40.64)
 		)
 		(stroke
@@ -1448,6 +2880,46 @@
 			(type default)
 		)
 		(uuid "693c22c1-cc57-4c89-af62-ecccc7519f9d")
+	)
+	(wire
+		(pts
+			(xy 264.16 33.02) (xy 264.16 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69eeab28-4d69-4811-912c-71b851bf9e55")
+	)
+	(wire
+		(pts
+			(xy 36.83 87.63) (xy 36.83 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73f53053-2758-4edb-98d7-e1b8e7b66d42")
+	)
+	(wire
+		(pts
+			(xy 261.62 35.56) (xy 264.16 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c6447ee-6c5f-4794-bc3f-2e4ba95cd832")
+	)
+	(wire
+		(pts
+			(xy 236.22 38.1) (xy 238.76 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d1f7e0f-cac3-4a25-a2f5-13d3fcf2b5e8")
 	)
 	(wire
 		(pts
@@ -1481,6 +2953,26 @@
 	)
 	(wire
 		(pts
+			(xy 261.62 30.48) (xy 264.16 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83ce53e1-a988-4676-9a17-3cfaf4fd073f")
+	)
+	(wire
+		(pts
+			(xy 181.61 41.91) (xy 193.04 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "850f5a1f-868d-4a60-8a0b-e49e6ce316c8")
+	)
+	(wire
+		(pts
 			(xy 33.02 38.1) (xy 30.48 38.1)
 		)
 		(stroke
@@ -1488,6 +2980,16 @@
 			(type default)
 		)
 		(uuid "869be9f0-9e36-4089-9c39-b18c67b186da")
+	)
+	(wire
+		(pts
+			(xy 236.22 38.1) (xy 236.22 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "875ac15e-6587-4acc-8cc6-9d240c6a3d61")
 	)
 	(wire
 		(pts
@@ -1511,6 +3013,26 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 105.41) (xy 49.53 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "902d68c4-0b8c-4221-a4ff-c8a6b0669829")
+	)
+	(wire
+		(pts
+			(xy 39.37 87.63) (xy 36.83 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "902e4d00-1ac4-43e9-a400-155d04173c63")
+	)
+	(wire
+		(pts
 			(xy 109.22 44.45) (xy 109.22 41.91)
 		)
 		(stroke
@@ -1518,6 +3040,16 @@
 			(type default)
 		)
 		(uuid "9145bfc1-da4d-4dcc-a174-b589cfa90e73")
+	)
+	(wire
+		(pts
+			(xy 186.69 30.48) (xy 186.69 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92393ee1-6780-4432-aaef-3b28b19495cb")
 	)
 	(wire
 		(pts
@@ -1541,6 +3073,36 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 38.1) (xy 186.69 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9888fdb3-db88-41d2-a876-d8900e9c2df2")
+	)
+	(wire
+		(pts
+			(xy 223.52 44.45) (xy 226.06 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98f29516-283e-4a28-83d7-d19b74be65a9")
+	)
+	(wire
+		(pts
+			(xy 190.5 39.37) (xy 186.69 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99198e5c-dc68-4023-894a-6b17cdf7df54")
+	)
+	(wire
+		(pts
 			(xy 91.44 44.45) (xy 109.22 44.45)
 		)
 		(stroke
@@ -1561,6 +3123,36 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 30.48) (xy 186.69 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ae305cb-a48a-49ab-8b16-5d71c76ce32c")
+	)
+	(wire
+		(pts
+			(xy 238.76 30.48) (xy 236.22 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c4e5f1c-0b33-46ac-a730-a03bf84d874f")
+	)
+	(wire
+		(pts
+			(xy 26.67 95.25) (xy 39.37 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fb3efcb-d07c-4388-b304-e53140cf3dfb")
+	)
+	(wire
+		(pts
 			(xy 30.48 53.34) (xy 33.02 53.34)
 		)
 		(stroke
@@ -1568,6 +3160,16 @@
 			(type default)
 		)
 		(uuid "a0f14b68-869a-450f-b44f-f52e040de597")
+	)
+	(wire
+		(pts
+			(xy 49.53 81.28) (xy 49.53 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3a144dd-c1fe-419f-8522-9227ec881ba8")
 	)
 	(wire
 		(pts
@@ -1588,6 +3190,16 @@
 			(type default)
 		)
 		(uuid "ad6c930b-e46d-44ad-9127-e3208e9aa595")
+	)
+	(wire
+		(pts
+			(xy 236.22 33.02) (xy 238.76 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0a83558-6d5a-43a8-b21d-f2081c5cfcd6")
 	)
 	(wire
 		(pts
@@ -1641,6 +3253,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 104.14) (xy 36.83 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4967596-9c2a-4c14-a38b-eea63cb59da5")
+	)
+	(wire
+		(pts
 			(xy 111.76 52.07) (xy 105.41 52.07)
 		)
 		(stroke
@@ -1661,6 +3283,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 97.79) (xy 36.83 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd7220d0-cd41-4e8b-9798-4312782c9464")
+	)
+	(wire
+		(pts
 			(xy 24.13 57.15) (xy 24.13 60.96)
 		)
 		(stroke
@@ -1671,6 +3303,56 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 81.28) (xy 36.83 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d096dcb6-e599-4ba2-9c1f-b95d696e0310")
+	)
+	(wire
+		(pts
+			(xy 186.69 30.48) (xy 186.69 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d218d183-088d-4b20-91a2-607bec43cb27")
+	)
+	(wire
+		(pts
+			(xy 49.53 104.14) (xy 49.53 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d546eb52-3200-45c3-8f46-d6df81dbb08f")
+	)
+	(wire
+		(pts
+			(xy 264.16 35.56) (xy 264.16 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6a7a69f-b356-4045-b782-9c4957452a5d")
+	)
+	(wire
+		(pts
+			(xy 36.83 81.28) (xy 49.53 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db259852-2008-433e-a069-7a7555977e45")
+	)
+	(wire
+		(pts
 			(xy 105.41 33.02) (xy 105.41 49.53)
 		)
 		(stroke
@@ -1678,6 +3360,16 @@
 			(type default)
 		)
 		(uuid "e05f4eef-2cba-4271-806d-275eb21fa7fb")
+	)
+	(wire
+		(pts
+			(xy 236.22 33.02) (xy 236.22 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0af1518-af2a-4236-8c13-950e4575bfa2")
 	)
 	(wire
 		(pts
@@ -1698,6 +3390,16 @@
 			(type default)
 		)
 		(uuid "ec0d0d08-e2d0-4638-80e4-6f4611bc9834")
+	)
+	(wire
+		(pts
+			(xy 236.22 30.48) (xy 236.22 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed728f7f-87ef-4b44-b52a-27287cdd283c")
 	)
 	(wire
 		(pts
@@ -1780,6 +3482,17 @@
 		)
 		(uuid "108adf8a-6fa9-49ca-ada4-6c0812aad547")
 	)
+	(hierarchical_label "I2C1_SDA"
+		(shape bidirectional)
+		(at 181.61 44.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2e8aba7b-cae0-4b47-a337-515e03aafd18")
+	)
 	(hierarchical_label "I2C1_SCL"
 		(shape bidirectional)
 		(at 69.85 40.64 0)
@@ -1790,6 +3503,28 @@
 			(justify left)
 		)
 		(uuid "50be62ac-8c15-4568-a09e-37a7661e70bf")
+	)
+	(hierarchical_label "I2C1_SCL"
+		(shape bidirectional)
+		(at 181.61 41.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "62061a54-593a-4198-b351-48ac4dec9c4a")
+	)
+	(hierarchical_label "I2C1_SDA"
+		(shape bidirectional)
+		(at 26.67 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8782747f-cf40-49b8-85b4-ab46e88504ac")
 	)
 	(hierarchical_label "I2C1_SCL"
 		(shape bidirectional)
@@ -1812,6 +3547,17 @@
 			(justify left)
 		)
 		(uuid "a1377673-a93b-4cce-9d99-bae661fc6848")
+	)
+	(hierarchical_label "I2C1_SCL"
+		(shape bidirectional)
+		(at 26.67 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e388860c-012e-464c-a718-eefb10766fc8")
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -2049,6 +3795,106 @@
 		)
 	)
 	(symbol
+		(lib_id "Sensor_Pressure:MS5607-02BA")
+		(at 49.53 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0fcb7f9b-02a7-49ac-858a-c6fe220dcf22")
+		(property "Reference" "U15"
+			(at 58.42 91.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MS5607-02BA"
+			(at 58.42 93.9799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_LGA:LGA-8_3x5mm_P1.25mm"
+			(at 49.53 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Data+Sheet%7FMS5607-02BA03%7FB2%7Fpdf%7FEnglish%7FENG_DS_MS5607-02BA03_B2.pdf%7FCAT-BLPS0035"
+			(at 49.53 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Barometric pressure sensor, 20cm resolution, 10 to 1200 mbar, I2C and SPI interface up to 20MHz, LGA-8"
+			(at 49.53 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "4f313e8d-4095-4b25-9e10-f35505855e25")
+		)
+		(pin "1"
+			(uuid "267f76cc-e4c0-4054-a71d-4d60706ca8a2")
+		)
+		(pin "5"
+			(uuid "c96a9023-1dd1-4be9-83da-d3674fd52edb")
+		)
+		(pin "7"
+			(uuid "13bed2e9-19fc-41aa-a6f2-f32145497a72")
+		)
+		(pin "4"
+			(uuid "4b92872c-308c-4cfe-9b65-407863c37770")
+		)
+		(pin "2"
+			(uuid "07f0b780-a429-4eb7-a50d-a88e75f1a507")
+		)
+		(pin "8"
+			(uuid "cd7dcd81-53ba-4c57-9c97-18df59474c73")
+		)
+		(pin "6"
+			(uuid "325707df-934a-475b-a53b-f72466e0d618")
+		)
+		(instances
+			(project "BLV_Cutaway"
+				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/32a6ffe4-fc14-461f-a9b5-9705ecbe0aac"
+					(reference "U15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 149.86 33.02 0)
 		(unit 1)
@@ -2208,6 +4054,322 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 186.69 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3de089b4-a6c4-45d5-b309-b8b9c2ece8c3")
+		(property "Reference" "#PWR082"
+			(at 186.69 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 186.69 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 186.69 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 186.69 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58ae2092-00e3-4a1b-bd35-6149917fd0b7")
+		)
+		(instances
+			(project "BLV_Cutaway"
+				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/32a6ffe4-fc14-461f-a9b5-9705ecbe0aac"
+					(reference "#PWR082")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 186.69 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "56584912-b62b-4e53-a38c-e41ce68ad4f5")
+		(property "Reference" "C36"
+			(at 184.404 35.306 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 184.404 37.846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 186.69 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 186.69 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "14cbd364-9f10-46e6-aaae-f9c5c6fc4623")
+		)
+		(pin "1"
+			(uuid "096ace84-cc38-49b2-8852-4f15fcf88262")
+		)
+		(instances
+			(project "BLV_Cutaway"
+				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/32a6ffe4-fc14-461f-a9b5-9705ecbe0aac"
+					(reference "C36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 31.75 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5b3ce474-b211-49ce-98bd-f52551a90bef")
+		(property "Reference" "C37"
+			(at 29.972 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 29.972 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 31.75 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 31.75 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8f8bfdea-8c21-466e-adc6-58fb951c624c")
+		)
+		(pin "1"
+			(uuid "35353430-3e02-4174-a41b-c07120c3c49e")
+		)
+		(instances
+			(project "BLV_Cutaway"
+				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/32a6ffe4-fc14-461f-a9b5-9705ecbe0aac"
+					(reference "C37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 186.69 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "62394f76-1bb5-44ef-ab4f-f44707740b23")
+		(property "Reference" "#PWR073"
+			(at 186.69 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 186.69 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 186.69 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 186.69 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "370b1942-037b-418a-a495-f662c48d4b97")
+		)
+		(instances
+			(project "BLV_Cutaway"
+				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/32a6ffe4-fc14-461f-a9b5-9705ecbe0aac"
+					(reference "#PWR073")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 96.52 57.15 0)
 		(unit 1)
 		(body_style 1)
@@ -2278,6 +4440,160 @@
 			(project "BLV_Cutaway"
 				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/32a6ffe4-fc14-461f-a9b5-9705ecbe0aac"
 					(reference "#PWR069")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EasyEDA2KiCadLib:DS3231SN#")
+		(at 208.28 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "706f885f-c2bc-4811-bd1f-14dae9dd843f")
+		(property "Reference" "U14"
+			(at 208.28 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DS3231SN#"
+			(at 208.28 26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EasyEDA2KiCadLib:SOIC-16_L10.3-W7.5-P1.27-LS10.3-BL"
+			(at 208.28 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Real-time-Clocks_MAXIM_DS3231SN_DS3231SN_C9866.html"
+			(at 208.28 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Extremely Accurate I2C-Integrated Real-Time ClockTCXOCrystal, 16-Pin SO, -40 to 85 degC"
+			(at 208.28 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ADI(亚德诺)/MAXIM(美信)"
+			(at 208.28 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DS3231SN#T&R"
+			(at 208.28 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C9866"
+			(at 208.28 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "9466bf04-34fe-4c8e-b810-d75fd4acddb9")
+		)
+		(pin "15"
+			(uuid "7d914449-2abc-4a6c-aacd-21a02339e06a")
+		)
+		(pin "8"
+			(uuid "d0757540-37a6-4b53-9b52-e8febe248c2e")
+		)
+		(pin "2"
+			(uuid "bb0b2504-7f6e-4112-9493-99decf6ccceb")
+		)
+		(pin "14"
+			(uuid "fb2f22e1-8592-41a2-bb92-eb557ff4d1d6")
+		)
+		(pin "16"
+			(uuid "435518cc-f693-43e4-a123-4a0d881a6ab3")
+		)
+		(pin "11"
+			(uuid "61f0785e-3ccf-48f8-9b45-4f68967acdb9")
+		)
+		(pin "4"
+			(uuid "7873d78d-f1a8-4f8e-a2e2-120d4b0c3c47")
+		)
+		(pin "3"
+			(uuid "de4d80b2-b317-4a4a-b3f9-f27ec53710b3")
+		)
+		(pin "1"
+			(uuid "043b5d4f-1eb9-40ef-9ede-c69db6e82998")
+		)
+		(pin "7"
+			(uuid "a6f5f21c-7ca1-4c41-9fa4-357f52ea9f73")
+		)
+		(pin "9"
+			(uuid "6c1117cb-b6f5-4b8c-b3ab-1978e5673f2c")
+		)
+		(pin "13"
+			(uuid "d1398a68-5fe0-4525-a9c1-70fe4db51e86")
+		)
+		(pin "10"
+			(uuid "ca3c82af-3f3b-40ea-8ef5-edcd15d37c85")
+		)
+		(pin "12"
+			(uuid "2bc6af09-17cb-4337-ba05-d2e8b3c94617")
+		)
+		(pin "6"
+			(uuid "80933d2f-d4ab-46cd-bd3a-67c196f4e010")
+		)
+		(instances
+			(project "BLV_Cutaway"
+				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/32a6ffe4-fc14-461f-a9b5-9705ecbe0aac"
+					(reference "U14")
 					(unit 1)
 				)
 			)
@@ -2433,6 +4749,161 @@
 				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/32a6ffe4-fc14-461f-a9b5-9705ecbe0aac"
 					(reference "#PWR062")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "DS3231SN#_1")
+		(lib_id "EasyEDA2KiCadLib:DS3231SN#")
+		(at 250.19 35.56 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d1f4ead-652e-4e8b-8dae-5178bb2a79de")
+		(property "Reference" "U14"
+			(at 250.19 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DS3231SN#"
+			(at 250.19 26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EasyEDA2KiCadLib:SOIC-16_L10.3-W7.5-P1.27-LS10.3-BL"
+			(at 250.19 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Real-time-Clocks_MAXIM_DS3231SN_DS3231SN_C9866.html"
+			(at 250.19 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Extremely Accurate I2C-Integrated Real-Time ClockTCXOCrystal, 16-Pin SO, -40 to 85 degC"
+			(at 250.19 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ADI(亚德诺)/MAXIM(美信)"
+			(at 250.19 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DS3231SN#T&R"
+			(at 250.19 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C9866"
+			(at 250.19 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "af9490fd-de06-4105-a984-b21f4d0dff49")
+		)
+		(pin "4"
+			(uuid "56feb5ce-0e2a-4ef9-b3e5-6ab1a32fb48a")
+		)
+		(pin "1"
+			(uuid "f4deb30a-c2b2-453e-a41a-474f92cebc9f")
+		)
+		(pin "3"
+			(uuid "686eccfa-b49b-4630-a804-07e31f87deed")
+		)
+		(pin "15"
+			(uuid "908cad62-8de1-4cac-9833-6860d8589d40")
+		)
+		(pin "16"
+			(uuid "bb261017-2f3c-4f7c-8c4c-63b2d0ca6921")
+		)
+		(pin "13"
+			(uuid "c6e8ba43-76ea-4421-88d4-d1fc5a094d93")
+		)
+		(pin "8"
+			(uuid "b63675af-696f-4925-b9cc-8ce55ccca06c")
+		)
+		(pin "6"
+			(uuid "9e335018-7b27-44c7-9c46-febb18cfcf88")
+		)
+		(pin "10"
+			(uuid "1bd9d72c-4748-4a7b-b79a-a71dfc14b4c7")
+		)
+		(pin "5"
+			(uuid "fd26fdda-4de0-47ae-a603-1bd4f7272d61")
+		)
+		(pin "11"
+			(uuid "83c484d2-0cf4-40ed-b04f-c8a97feca1a0")
+		)
+		(pin "12"
+			(uuid "b7416d77-e910-42ce-884a-0229ed4c76b3")
+		)
+		(pin "7"
+			(uuid "04238b56-de51-4b62-8451-bd563f69808e")
+		)
+		(pin "9"
+			(uuid "5630ad93-e564-4631-aaf4-24c195416c8c")
+		)
+		(pin "14"
+			(uuid "2d1d1717-5967-4f28-86a3-8f696c32148d")
+		)
+		(instances
+			(project "BLV_Cutaway"
+				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/32a6ffe4-fc14-461f-a9b5-9705ecbe0aac"
+					(reference "U14")
+					(unit 2)
 				)
 			)
 		)
@@ -2730,6 +5201,160 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 226.06 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9c2dd419-07f9-4863-9423-ef560b7f665a")
+		(property "Reference" "#PWR074"
+			(at 226.06 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 226.06 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 226.06 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f8cb362c-dc07-407c-9d27-706473860439")
+		)
+		(instances
+			(project "BLV_Cutaway"
+				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/32a6ffe4-fc14-461f-a9b5-9705ecbe0aac"
+					(reference "#PWR074")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 49.53 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "adeb9af5-39e3-43fa-9073-ff3b81749403")
+		(property "Reference" "#PWR083"
+			(at 49.53 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 49.53 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 49.53 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 49.53 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "66184512-54cc-4a1f-8900-dc815fd5f060")
+		)
+		(instances
+			(project "BLV_Cutaway"
+				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/32a6ffe4-fc14-461f-a9b5-9705ecbe0aac"
+					(reference "#PWR083")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 24.13 33.02 0)
 		(unit 1)
@@ -2878,6 +5503,83 @@
 			(project "BLV_Cutaway"
 				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/32a6ffe4-fc14-461f-a9b5-9705ecbe0aac"
 					(reference "#PWR066")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 264.16 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b86038c2-8a6d-426e-a640-1f76f081a0ee")
+		(property "Reference" "#PWR076"
+			(at 264.16 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 264.16 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 264.16 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 264.16 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc0ea66c-f81b-4fa1-9726-251d5637df69")
+		)
+		(instances
+			(project "BLV_Cutaway"
+				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/32a6ffe4-fc14-461f-a9b5-9705ecbe0aac"
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -3113,6 +5815,160 @@
 			(project "BLV_Cutaway"
 				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/32a6ffe4-fc14-461f-a9b5-9705ecbe0aac"
 					(reference "C33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 236.22 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f2062330-f1a5-4b68-8ee8-2a49f7853256")
+		(property "Reference" "#PWR075"
+			(at 236.22 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 236.22 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 236.22 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 236.22 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4f463de8-c22a-4c3b-b160-a970c8e83ca6")
+		)
+		(instances
+			(project "BLV_Cutaway"
+				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/32a6ffe4-fc14-461f-a9b5-9705ecbe0aac"
+					(reference "#PWR075")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 49.53 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f51c4bfc-8bcb-4bf8-8574-aad7e37de067")
+		(property "Reference" "#PWR084"
+			(at 49.53 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 49.53 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 49.53 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 49.53 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0f309a71-3735-473a-a116-b780b529cebe")
+		)
+		(instances
+			(project "BLV_Cutaway"
+				(path "/80a23bfb-aae0-4207-bdfe-0eafbda2f7c7/32a6ffe4-fc14-461f-a9b5-9705ecbe0aac"
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)

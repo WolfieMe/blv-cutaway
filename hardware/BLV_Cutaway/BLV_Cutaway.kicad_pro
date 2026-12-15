@@ -615,7 +615,7 @@
       "default_line_thickness": 6.0,
       "default_text_size": 50.0,
       "field_names": [],
-      "hop_over_size_choice": 3,
+      "hop_over_size_choice": 0,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
       "intersheets_ref_short": false,
@@ -656,7 +656,7 @@
         "uuid": "80a23bfb-aae0-4207-bdfe-0eafbda2f7c7"
       }
     ],
-    "used_designators": "SIM1",
+    "used_designators": "Q3-5,SIM1,C34-40,#PWR31,#PWR52,#PWR59-61,#PWR72-92,J3-8,R23-33,U14-16,M1,TP9-17",
     "variants": []
   },
   "sheets": [
@@ -673,20 +673,24 @@
       "Power"
     ],
     [
-      "bb2ff94e-7d52-4611-bdae-160c29ec6d3d",
-      "RF"
+      "9eb7bad1-3a23-44f7-8e41-98e38d4605f3",
+      "Radio"
     ],
     [
       "32a6ffe4-fc14-461f-a9b5-9705ecbe0aac",
       "Sensors"
     ],
     [
-      "9aaa978d-8f25-473e-ab00-a2d5dc068f4c",
+      "ad3b371a-c28c-464f-9442-4d2bb8578803",
       "Motor"
     ],
     [
-      "48e07623-90a2-4c0b-b7c6-79377fbad38f",
+      "96c9a0ec-6857-4669-9a10-e99af3d92df2",
       "Micro SD Card"
+    ],
+    [
+      "a04dfbb2-96c5-4795-9125-31668e724baa",
+      "Thermals"
     ]
   ],
   "text_variables": {},
