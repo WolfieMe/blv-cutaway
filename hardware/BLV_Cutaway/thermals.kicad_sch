@@ -1627,7 +1627,7 @@
 		(at 110.49 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e99957b2-49ad-4f1a-8464-4e5ae447a2d1")
+		(uuid "96f08d0d-3c7a-4c18-8587-da57c8ba3dce")
 	)
 	(wire
 		(pts
@@ -1661,7 +1661,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 87.63) (xy 99.06 87.63)
+			(xy 100.33 87.63) (xy 99.06 87.63)
 		)
 		(stroke
 			(width 0)
@@ -1751,7 +1751,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 87.63) (xy 110.49 87.63)
+			(xy 107.95 87.63) (xy 110.49 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2424,7 +2424,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 105.41 87.63 270)
+		(at 104.14 87.63 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2434,7 +2434,7 @@
 		(dnp no)
 		(uuid "9a50d5d0-b061-4393-ad72-eaa57b085cf6")
 		(property "Reference" "R27"
-			(at 105.41 89.662 90)
+			(at 104.14 89.662 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2444,7 +2444,7 @@
 			)
 		)
 		(property "Value" "3.3k"
-			(at 105.41 87.63 90)
+			(at 104.14 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2454,7 +2454,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 105.41 85.852 90)
+			(at 104.14 85.852 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2465,7 +2465,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.41 87.63 0)
+			(at 104.14 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2476,7 +2476,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 105.41 87.63 0)
+			(at 104.14 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
