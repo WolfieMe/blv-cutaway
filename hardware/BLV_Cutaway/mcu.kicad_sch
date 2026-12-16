@@ -3437,8 +3437,8 @@
 		)
 	)
 	(rectangle
-		(start 41.91 187.96)
-		(end 69.85 203.2)
+		(start 12.7 187.96)
+		(end 40.64 203.2)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3449,8 +3449,8 @@
 		(uuid "0efe01c4-257b-4114-a822-9aeba1f14e56")
 	)
 	(rectangle
-		(start 72.39 182.88)
-		(end 100.33 203.2)
+		(start 43.18 161.29)
+		(end 71.12 181.61)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3461,8 +3461,8 @@
 		(uuid "36eba306-e16f-4c8c-8c96-ab2acba86158")
 	)
 	(rectangle
-		(start 102.87 182.88)
-		(end 130.81 203.2)
+		(start 43.18 182.88)
+		(end 71.12 203.2)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3473,8 +3473,8 @@
 		(uuid "3c74a3e3-1937-422c-ae89-599ddd5da4ad")
 	)
 	(rectangle
-		(start 12.7 187.96)
-		(end 39.37 203.2)
+		(start 12.7 170.18)
+		(end 40.64 185.42)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3522,7 +3522,7 @@
 	)
 	(text "I2C1 Bus Test Points"
 		(exclude_from_sim no)
-		(at 42.164 188.722 0)
+		(at 12.954 188.722 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3535,7 +3535,7 @@
 	)
 	(text "SPI1 Bus Test Points"
 		(exclude_from_sim no)
-		(at 103.378 183.642 0)
+		(at 43.688 183.642 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3619,7 +3619,7 @@
 	)
 	(text "SPI0 Bus Test Points"
 		(exclude_from_sim no)
-		(at 72.644 183.642 0)
+		(at 43.434 162.052 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3632,7 +3632,7 @@
 	)
 	(text "I2C0 Bus Test Points"
 		(exclude_from_sim no)
-		(at 12.954 188.722 0)
+		(at 12.954 170.942 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3924,10 +3924,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fa0363df-3ecc-45ad-bca7-51bc4b42349f")
-	)
-	(no_connect
-		(at 227.33 149.86)
-		(uuid "a7cd015e-32d8-4778-9538-887f02568824")
 	)
 	(no_connect
 		(at 15.24 62.23)
@@ -9088,7 +9084,7 @@
 	)
 	(hierarchical_label "SPI0_MOSI"
 		(shape bidirectional)
-		(at 87.63 195.58 0)
+		(at 58.42 173.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9110,7 +9106,7 @@
 	)
 	(hierarchical_label "I2C0_SDA"
 		(shape bidirectional)
-		(at 27.94 195.58 0)
+		(at 27.94 177.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9143,7 +9139,7 @@
 	)
 	(hierarchical_label "SPI1_MOSI"
 		(shape bidirectional)
-		(at 118.11 195.58 0)
+		(at 58.42 195.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9185,6 +9181,17 @@
 		)
 		(uuid "798ed2fd-6770-4cf3-998c-7fa3c178253d")
 	)
+	(hierarchical_label "RADIO_DIO1"
+		(shape bidirectional)
+		(at 227.33 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7baa7d36-9450-4153-8932-d122281f2b02")
+	)
 	(hierarchical_label "I2C1_SCL"
 		(shape bidirectional)
 		(at 307.34 96.52 0)
@@ -9220,7 +9227,7 @@
 	)
 	(hierarchical_label "I2C1_SDA"
 		(shape bidirectional)
-		(at 57.15 195.58 0)
+		(at 27.94 195.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9242,7 +9249,7 @@
 	)
 	(hierarchical_label "I2C1_SCL"
 		(shape bidirectional)
-		(at 57.15 200.66 0)
+		(at 27.94 200.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9264,7 +9271,7 @@
 	)
 	(hierarchical_label "SPI0_SCK"
 		(shape bidirectional)
-		(at 87.63 190.5 0)
+		(at 58.42 168.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9275,7 +9282,7 @@
 	)
 	(hierarchical_label "RADIO_RXEN"
 		(shape bidirectional)
-		(at 227.33 134.62 0)
+		(at 227.33 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9286,7 +9293,7 @@
 	)
 	(hierarchical_label "SPI1_SCK"
 		(shape bidirectional)
-		(at 118.11 190.5 0)
+		(at 58.42 190.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9330,7 +9337,7 @@
 	)
 	(hierarchical_label "I2C0_SCL"
 		(shape bidirectional)
-		(at 27.94 200.66 0)
+		(at 27.94 182.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9352,7 +9359,7 @@
 	)
 	(hierarchical_label "RADIO_TXEN"
 		(shape bidirectional)
-		(at 227.33 132.08 0)
+		(at 227.33 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9363,7 +9370,7 @@
 	)
 	(hierarchical_label "RADIO_RESET"
 		(shape bidirectional)
-		(at 227.33 129.54 0)
+		(at 227.33 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9374,7 +9381,7 @@
 	)
 	(hierarchical_label "SPI1_MISO"
 		(shape bidirectional)
-		(at 118.11 200.66 0)
+		(at 58.42 200.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9396,7 +9403,7 @@
 	)
 	(hierarchical_label "SPI0_MISO"
 		(shape bidirectional)
-		(at 87.63 200.66 0)
+		(at 58.42 179.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9485,7 +9492,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 87.63 195.58 90)
+		(at 58.42 173.99 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9495,7 +9502,7 @@
 		(dnp no)
 		(uuid "08e1ddc0-ae07-493a-97c2-958ded44c5fd")
 		(property "Reference" "TP10"
-			(at 82.804 194.31 90)
+			(at 53.594 172.72 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9506,7 +9513,7 @@
 			)
 		)
 		(property "Value" "SPI0_MOSI"
-			(at 82.804 196.85 90)
+			(at 53.594 175.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9517,7 +9524,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 87.63 190.5 0)
+			(at 58.42 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9528,7 +9535,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87.63 190.5 0)
+			(at 58.42 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9539,7 +9546,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 87.63 195.58 0)
+			(at 58.42 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9889,7 +9896,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 27.94 200.66 90)
+		(at 27.94 182.88 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9899,7 +9906,7 @@
 		(dnp no)
 		(uuid "1098507c-14ba-4088-857a-6c6e0973b570")
 		(property "Reference" "TP2"
-			(at 23.114 199.39 90)
+			(at 23.114 181.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9910,7 +9917,7 @@
 			)
 		)
 		(property "Value" "I2C0_SCL"
-			(at 23.114 201.93 90)
+			(at 23.114 184.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9921,7 +9928,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 27.94 195.58 0)
+			(at 27.94 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9932,7 +9939,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 27.94 195.58 0)
+			(at 27.94 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9943,7 +9950,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 27.94 200.66 0)
+			(at 27.94 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9967,7 +9974,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 118.11 190.5 90)
+		(at 58.42 190.5 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9977,7 +9984,7 @@
 		(dnp no)
 		(uuid "10dd8e20-18bd-4d5e-8a52-540f94ed3b9c")
 		(property "Reference" "TP12"
-			(at 113.284 189.23 90)
+			(at 53.594 189.23 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9988,7 +9995,7 @@
 			)
 		)
 		(property "Value" "SPI0_SCK"
-			(at 113.284 191.77 90)
+			(at 53.594 191.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9999,7 +10006,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 118.11 185.42 0)
+			(at 58.42 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10010,7 +10017,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 185.42 0)
+			(at 58.42 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10021,7 +10028,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 118.11 190.5 0)
+			(at 58.42 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10206,7 +10213,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 57.15 200.66 90)
+		(at 27.94 200.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10216,7 +10223,7 @@
 		(dnp no)
 		(uuid "13ff1bd9-ab5d-4744-942d-5fae2a38ca9e")
 		(property "Reference" "TP4"
-			(at 52.324 199.39 90)
+			(at 23.114 199.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10227,7 +10234,7 @@
 			)
 		)
 		(property "Value" "I2C1_SCL"
-			(at 52.324 201.93 90)
+			(at 23.114 201.93 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10238,7 +10245,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 57.15 195.58 0)
+			(at 27.94 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10249,7 +10256,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 195.58 0)
+			(at 27.94 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10260,7 +10267,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 57.15 200.66 0)
+			(at 27.94 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11374,7 +11381,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 27.94 195.58 90)
+		(at 27.94 177.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11384,7 +11391,7 @@
 		(dnp no)
 		(uuid "59e942a1-adb1-4acf-8d67-18058057f4e8")
 		(property "Reference" "TP1"
-			(at 23.114 194.31 90)
+			(at 23.114 176.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11395,7 +11402,7 @@
 			)
 		)
 		(property "Value" "I2C0_SDA"
-			(at 23.114 196.85 90)
+			(at 23.114 179.07 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11406,7 +11413,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 27.94 190.5 0)
+			(at 27.94 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11417,7 +11424,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 27.94 190.5 0)
+			(at 27.94 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11428,7 +11435,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 27.94 195.58 0)
+			(at 27.94 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11452,7 +11459,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 87.63 190.5 90)
+		(at 58.42 168.91 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11462,7 +11469,7 @@
 		(dnp no)
 		(uuid "5d6bf83b-32f2-46b1-8cf9-4c37c5a8afe0")
 		(property "Reference" "TP9"
-			(at 82.804 189.23 90)
+			(at 53.594 167.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11473,7 +11480,7 @@
 			)
 		)
 		(property "Value" "SPI0_SCK"
-			(at 82.804 191.77 90)
+			(at 53.594 170.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11484,7 +11491,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 87.63 185.42 0)
+			(at 58.42 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11495,7 +11502,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87.63 185.42 0)
+			(at 58.42 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11506,7 +11513,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 87.63 190.5 0)
+			(at 58.42 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12290,7 +12297,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 118.11 200.66 90)
+		(at 58.42 200.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12300,7 +12307,7 @@
 		(dnp no)
 		(uuid "91af3aa5-42aa-4328-9fa3-2eef2f5335ca")
 		(property "Reference" "TP14"
-			(at 113.284 199.39 90)
+			(at 53.594 199.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12311,7 +12318,7 @@
 			)
 		)
 		(property "Value" "SPI0_MISO"
-			(at 113.284 201.93 90)
+			(at 53.594 201.93 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12322,7 +12329,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 118.11 195.58 0)
+			(at 58.42 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12333,7 +12340,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 195.58 0)
+			(at 58.42 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12344,7 +12351,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 118.11 200.66 0)
+			(at 58.42 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13098,7 +13105,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 87.63 200.66 90)
+		(at 58.42 179.07 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13108,7 +13115,7 @@
 		(dnp no)
 		(uuid "be60e054-ccf9-414a-96ca-217dd498b196")
 		(property "Reference" "TP11"
-			(at 82.804 199.39 90)
+			(at 53.594 177.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13119,7 +13126,7 @@
 			)
 		)
 		(property "Value" "SPI0_MISO"
-			(at 82.804 201.93 90)
+			(at 53.594 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13130,7 +13137,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 87.63 195.58 0)
+			(at 58.42 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13141,7 +13148,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87.63 195.58 0)
+			(at 58.42 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13152,7 +13159,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 87.63 200.66 0)
+			(at 58.42 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13254,7 +13261,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 118.11 195.58 90)
+		(at 58.42 195.58 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13264,7 +13271,7 @@
 		(dnp no)
 		(uuid "c451dbd6-3944-4cc4-82ee-6da9f7e47ed2")
 		(property "Reference" "TP13"
-			(at 113.284 194.31 90)
+			(at 53.594 194.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13275,7 +13282,7 @@
 			)
 		)
 		(property "Value" "SPI0_MOSI"
-			(at 113.284 196.85 90)
+			(at 53.594 196.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13286,7 +13293,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 118.11 190.5 0)
+			(at 58.42 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13297,7 +13304,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 190.5 0)
+			(at 58.42 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13308,7 +13315,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 118.11 195.58 0)
+			(at 58.42 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13332,7 +13339,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 57.15 195.58 90)
+		(at 27.94 195.58 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13342,7 +13349,7 @@
 		(dnp no)
 		(uuid "c65eb714-527f-48d2-b5ad-65f1b4ad641d")
 		(property "Reference" "TP3"
-			(at 52.324 194.31 90)
+			(at 23.114 194.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13353,7 +13360,7 @@
 			)
 		)
 		(property "Value" "I2C1_SDA"
-			(at 52.324 196.85 90)
+			(at 23.114 196.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13364,7 +13371,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 57.15 190.5 0)
+			(at 27.94 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13375,7 +13382,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 190.5 0)
+			(at 27.94 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13386,7 +13393,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 57.15 195.58 0)
+			(at 27.94 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

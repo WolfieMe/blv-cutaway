@@ -312,7 +312,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 125.73) (xy 203.2 125.73)
+			(xy 148.59 128.27) (xy 203.2 128.27)
 		)
 		(stroke
 			(width 0)
@@ -322,7 +322,17 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 116.84) (xy 153.67 123.19)
+			(xy 156.21 120.65) (xy 156.21 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61627f56-8c7e-46aa-89bf-1f5934ed0a7b")
+	)
+	(wire
+		(pts
+			(xy 151.13 116.84) (xy 151.13 125.73)
 		)
 		(stroke
 			(width 0)
@@ -332,7 +342,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 120.65) (xy 203.2 120.65)
+			(xy 153.67 123.19) (xy 203.2 123.19)
 		)
 		(stroke
 			(width 0)
@@ -402,7 +412,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 123.19) (xy 203.2 123.19)
+			(xy 151.13 125.73) (xy 203.2 125.73)
 		)
 		(stroke
 			(width 0)
@@ -452,7 +462,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 116.84) (xy 151.13 125.73)
+			(xy 148.59 116.84) (xy 148.59 128.27)
 		)
 		(stroke
 			(width 0)
@@ -472,6 +482,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 120.65) (xy 156.21 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e821adc6-ef8b-44e9-abb9-e8ce3e17ae63")
+	)
+	(wire
+		(pts
 			(xy 96.52 69.85) (xy 127 69.85)
 		)
 		(stroke
@@ -482,7 +502,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 116.84) (xy 156.21 120.65)
+			(xy 153.67 116.84) (xy 153.67 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1210,7 +1230,7 @@
 			)
 		)
 		(pin "RADIO_RESET" bidirectional
-			(at 156.21 116.84 270)
+			(at 153.67 116.84 270)
 			(uuid "d0faa2fb-f537-4579-80a6-957c06f8147b")
 			(effects
 				(font
@@ -1220,7 +1240,7 @@
 			)
 		)
 		(pin "RADIO_RXEN" bidirectional
-			(at 153.67 116.84 270)
+			(at 151.13 116.84 270)
 			(uuid "7cafb8a1-141d-43fa-a7e7-0cd6a8dc486e")
 			(effects
 				(font
@@ -1230,7 +1250,7 @@
 			)
 		)
 		(pin "RADIO_TXEN" bidirectional
-			(at 151.13 116.84 270)
+			(at 148.59 116.84 270)
 			(uuid "1dd6f334-f9f4-4bd8-bda3-4168d3a63fb4")
 			(effects
 				(font
@@ -1332,6 +1352,16 @@
 		(pin "TMP_PRB" bidirectional
 			(at 127 87.63 180)
 			(uuid "48c79604-0f5f-4516-842e-fa8211681586")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RADIO_DIO1" bidirectional
+			(at 156.21 116.84 270)
+			(uuid "36463076-f803-46cf-ae6c-8dfa53eaf3e0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1574,7 +1604,7 @@
 	)
 	(sheet
 		(at 203.2 101.6)
-		(size 22.86 27.94)
+		(size 22.86 30.48)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1600,7 +1630,7 @@
 			)
 		)
 		(property "Sheetfile" "radio.kicad_sch"
-			(at 203.2 130.1246 0)
+			(at 203.2 132.6646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1621,7 +1651,7 @@
 			)
 		)
 		(pin "RADIO_RESET" bidirectional
-			(at 203.2 120.65 180)
+			(at 203.2 123.19 180)
 			(uuid "591660cd-0cab-4099-988a-9667146493e5")
 			(effects
 				(font
@@ -1631,7 +1661,7 @@
 			)
 		)
 		(pin "RADIO_RXEN" bidirectional
-			(at 203.2 123.19 180)
+			(at 203.2 125.73 180)
 			(uuid "27f9484a-8433-42f5-a448-c43f77e1fd0e")
 			(effects
 				(font
@@ -1641,7 +1671,7 @@
 			)
 		)
 		(pin "RADIO_TXEN" bidirectional
-			(at 203.2 125.73 180)
+			(at 203.2 128.27 180)
 			(uuid "c7e052d0-c6c3-4aca-8fcf-3878f79740d9")
 			(effects
 				(font
@@ -1683,6 +1713,16 @@
 		(pin "SPI1_SCK" bidirectional
 			(at 203.2 105.41 180)
 			(uuid "42b92bf8-68d6-4492-be30-6d7f9235f2be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RADIO_DIO1" bidirectional
+			(at 203.2 120.65 180)
+			(uuid "e39e60a5-dbb0-4966-9b15-a9937aaab619")
 			(effects
 				(font
 					(size 1.27 1.27)
