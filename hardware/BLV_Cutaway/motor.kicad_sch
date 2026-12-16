@@ -1505,7 +1505,7 @@
 		(uuid "3cd8b8f3-559c-43f0-8db5-76f83edc2497")
 	)
 	(junction
-		(at 135.89 62.23)
+		(at 134.62 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8a1c54ce-1a05-46d6-8ffc-298a41f8aafa")
@@ -1524,7 +1524,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 71.12) (xy 135.89 72.39)
+			(xy 134.62 71.12) (xy 134.62 72.39)
 		)
 		(stroke
 			(width 0)
@@ -1534,7 +1534,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 62.23) (xy 135.89 62.23)
+			(xy 132.08 62.23) (xy 134.62 62.23)
 		)
 		(stroke
 			(width 0)
@@ -1594,7 +1594,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 62.23) (xy 125.73 62.23)
+			(xy 100.33 62.23) (xy 124.46 62.23)
 		)
 		(stroke
 			(width 0)
@@ -1624,7 +1624,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 62.23) (xy 135.89 63.5)
+			(xy 134.62 62.23) (xy 134.62 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1634,7 +1634,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 62.23) (xy 138.43 62.23)
+			(xy 134.62 62.23) (xy 137.16 62.23)
 		)
 		(stroke
 			(width 0)
@@ -1675,7 +1675,7 @@
 	)
 	(hierarchical_label "MTR_CTRL"
 		(shape bidirectional)
-		(at 138.43 62.23 0)
+		(at 137.16 62.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2251,7 +2251,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 135.89 67.31 0)
+		(at 134.62 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2261,7 +2261,7 @@
 		(dnp no)
 		(uuid "89042b0d-9612-4aef-9356-5f37c1aa47a0")
 		(property "Reference" "R31"
-			(at 137.922 67.31 90)
+			(at 136.652 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2271,7 +2271,7 @@
 			)
 		)
 		(property "Value" "3.3k"
-			(at 135.89 67.31 90)
+			(at 134.62 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2281,7 +2281,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 134.112 67.31 90)
+			(at 132.842 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2292,7 +2292,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 67.31 0)
+			(at 134.62 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2303,7 +2303,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 135.89 67.31 0)
+			(at 134.62 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2567,7 +2567,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 135.89 72.39 0)
+		(at 134.62 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2577,7 +2577,7 @@
 		(dnp no)
 		(uuid "e2a6e0ef-9cfa-4f88-9bb2-c0cac5bc856f")
 		(property "Reference" "#PWR089"
-			(at 135.89 78.74 0)
+			(at 134.62 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2588,7 +2588,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 135.89 76.2 0)
+			(at 134.62 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2598,7 +2598,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 72.39 0)
+			(at 134.62 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2609,7 +2609,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 72.39 0)
+			(at 134.62 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2620,7 +2620,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 135.89 72.39 0)
+			(at 134.62 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2644,7 +2644,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 129.54 62.23 270)
+		(at 128.27 62.23 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2654,7 +2654,7 @@
 		(dnp no)
 		(uuid "f50c4041-87fe-4067-ab74-a88cae0f782d")
 		(property "Reference" "R30"
-			(at 129.54 60.198 90)
+			(at 128.27 60.198 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2664,7 +2664,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 129.54 62.23 90)
+			(at 128.27 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2674,7 +2674,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 60.452 90)
+			(at 128.27 60.452 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2685,7 +2685,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 62.23 0)
+			(at 128.27 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2696,7 +2696,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 129.54 62.23 0)
+			(at 128.27 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
